@@ -5,6 +5,7 @@ const STATUSES = ['watching', 'emerging', 'triggered', 'confirmed', 'dismissed']
 export default function UpdateModal({ signal, onSave, onClose }) {
   const [status, setStatus] = useState(signal.status)
   const [note, setNote] = useState('')
+  const [sourceUrl, setSourceUrl] = useState(signal.sourceUrl || '')
 
   return (
     <div className="modal-overlay" onClick={e => e.target === e.currentTarget && onClose()}>
@@ -31,12 +32,21 @@ export default function UpdateModal({ signal, onSave, onClose }) {
             ))}
           </div>
 
+          <label className="modal-label">Source URL (optional)</label>
+          <input
+            className="modal-input"
+            type="url"
+            value={sourceUrl}
+            onChange={e => setSourceUrl(e.target.value)}
+            placeholder="https://..."
+          />
+
           <label className="modal-label">Note (optional)</label>
           <textarea
             className="modal-textarea"
             value={note}
             onChange={e => setNote(e.target.value)}
-            placeholder="Add context, source link, or observation..."
+            placeholder="Add context or observation..."
             rows={3}
           />
 
@@ -48,7 +58,7 @@ export default function UpdateModal({ signal, onSave, onClose }) {
         </div>
         <div className="modal-footer">
           <button className="btn-secondary" onClick={onClose}>Cancel</button>
-          <button className="btn-primary" onClick={() => onSave(signal.id, status, note)}>
+          <button className="btn-primary" onClick={() => onSave(signal.id, status, note, sourceUrl)}>
             Save Update
           </button>
         </div>

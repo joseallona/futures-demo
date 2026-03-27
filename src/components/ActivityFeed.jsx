@@ -52,6 +52,11 @@ export default function ActivityFeed({ logs, scenarios, limit, full }) {
                 <span style={{ color: STATUS_COLORS[entry.newStatus], fontWeight: 600 }}>{entry.newStatus}</span>
               </div>
               {entry.note && <div className="log-note">"{entry.note}"</div>}
+              {entry.sourceUrl && (
+                <a href={entry.sourceUrl} target="_blank" rel="noreferrer" className="log-source-link">
+                  View source ↗
+                </a>
+              )}
             </div>
           ))}
         </div>

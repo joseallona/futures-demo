@@ -31,7 +31,7 @@ app.get('/api/data', (req, res) => {
 
 app.put('/api/signals/:id', (req, res) => {
   const { id } = req.params
-  const { status, note } = req.body
+  const { status, note, sourceUrl } = req.body
   const signals = read('signals.json')
   const logs = read('logs.json')
 
@@ -45,6 +45,7 @@ app.put('/api/signals/:id', (req, res) => {
         previousStatus = signal.status
         signal.status = status
         if (note) signal.notes = note
+        if (sourceUrl !== undefined) signal.sourceUrl = sourceUrl
         signal.lastUpdated = new Date().toISOString()
         scenarioId = sId
         signalType = type
@@ -65,7 +66,8 @@ app.put('/api/signals/:id', (req, res) => {
     timestamp: new Date().toISOString(),
     previousStatus,
     newStatus: status,
-    note: note || ''
+    note: note || '',
+    sourceUrl: sourceUrl || ''
   })
 
   write('signals.json', signals)

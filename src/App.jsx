@@ -37,11 +37,11 @@ export default function App() {
 
   useEffect(() => { fetchData() }, [fetchData])
 
-  const handleUpdate = async (signalId, status, note) => {
+  const handleUpdate = async (signalId, status, note, sourceUrl) => {
     await fetch(`/api/signals/${signalId}`, {
       method: 'PUT',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ status, note })
+      body: JSON.stringify({ status, note, sourceUrl })
     })
     setEditingSignal(null)
     await fetchData()

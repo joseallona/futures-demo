@@ -18,7 +18,11 @@ export default function SignalCard({ signal, onClick }) {
         </span>
       </div>
       <div className="signal-text">{signal.text}</div>
-      <div className="signal-source">{signal.source}</div>
+      <div className="signal-source">
+        {signal.sourceUrl
+          ? <a href={signal.sourceUrl} target="_blank" rel="noreferrer" className="signal-source-link" onClick={e => e.stopPropagation()}>{signal.source}</a>
+          : signal.source}
+      </div>
       {signal.notes && <div className="signal-notes">{signal.notes}</div>}
       {signal.lastUpdated && (
         <div className="signal-updated">
