@@ -1,0 +1,56 @@
+Category,Name,Type,Description,URL,Analysis_Step,Scenario_Relevance,Notes
+FRAMEWORKS,Three Horizons Framework,Book/Framework,"Sharpe, Hodgson, Leicester (2016). Three Horizons: A Pathways Practice for Transformation",https://en.wikipedia.org/wiki/Three_Horizons,Methodology,All,International Futures Forum
+FRAMEWORKS,Scenario Planning (Shell Method),Framework,Herman Kahn (RAND 1950s) refined by Royal Dutch Shell (1970s),https://en.wikipedia.org/wiki/Scenario_planning,Methodology,All scenarios,Foundation of four scenario development
+FRAMEWORKS,The Art of the Long View,Book,Peter Schwartz (1991). Currency Doubleday,,Methodology,All,Core scenario planning reference
+FRAMEWORKS,STEEP Analysis,Framework,Standard strategic scanning framework,,Methodology,Drivers of Change,"Social, Technological, Economic, Environmental, Political"
+FRAMEWORKS,Wind Tunneling,Framework,Scenario strategy testing methodology,,Methodology,Wind Tunnel,Tests strategies against multiple futures
+FRAMEWORKS,Causal Layered Analysis,Framework,Sohail Inayatullah,,Methodology,All,"Four levels: litany, systemic, worldview, myth/metaphor"
+RESEARCH ORGANIZATIONS,Altos Labs,Research Organization,"Epigenetic reprogramming research, partial cellular rejuvenation",https://altoslabs.com,Scenarios,"A, C","Backed by Jeff Bezos, Amazon"
+RESEARCH ORGANIZATIONS,Calico (Google),Research Organization,Longevity research subsidiary of Alphabet,https://calicolabs.com,Scenarios,"A, C",Long-term aging biology research
+RESEARCH ORGANIZATIONS,Turn Biotechnologies,Biotech Company,mRNA-based epigenetic reprogramming,https://www.turn.bio,Scenarios,"A, C",Targeting cellular age reversal
+RESEARCH ORGANIZATIONS,Unity Biotechnology,Biotech Company,Senolytic therapies — clearing senescent cells,https://unitybiotechnology.com,Scenarios,"B, C",Phase 2/3 senolytic trials
+RESEARCH ORGANIZATIONS,Insilico Medicine,Biotech Company,AI-accelerated drug discovery for aging,https://insilico.com,Drivers,"B, C",Geroprotector identification
+RESEARCH ORGANIZATIONS,BioAge Labs,Biotech Company,Aging biomarker platform and drug discovery,https://bioagelabs.com,Monitoring,B,Blood biomarker-based aging research
+RESEARCH ORGANIZATIONS,Rejuvenate Bio,Biotech Company,Gene therapy for age reversal,https://www.rejuvenatebio.com,Scenarios,"A, C",George Church lab spinout
+CLINICAL TRIALS & SCIENCE,TAME Trial (Targeting Aging with Metformin),Clinical Trial,First FDA-recognized aging trial — designed to force aging-as-disease reclassification,https://clinicaltrials.gov,Critical Uncertainties,"B, C","Nir Barzilai PI; landmark regulatory precedent"
+CLINICAL TRIALS & SCIENCE,Yamanaka Factors,Scientific Discovery,"Shinya Yamanaka (2006) — four transcription factors that reprogram adult cells to pluripotency",https://pubmed.ncbi.nlm.nih.gov/16904174/,Scenarios,"A, C","Nobel Prize 2012; foundation of reprogramming"
+CLINICAL TRIALS & SCIENCE,Senolytic Research,Research Area,Clearance of senescent (zombie) cells to reduce age-related dysfunction,https://www.nature.com,Scenarios,"B, C","Unity Bio, Mayo Clinic leading trials"
+CLINICAL TRIALS & SCIENCE,Epigenetic Clocks,Scientific Tool,Horvath Clock and successors — DNA methylation-based biological age measurement,https://pubmed.ncbi.nlm.nih.gov/24138928/,Monitoring,All,Steve Horvath (UCLA); gold standard bio-age marker
+KEY RESEARCHERS,David Sinclair,Researcher,Harvard Medical School — epigenetic reprogramming and NAD+ pathways,https://sinclair.hms.harvard.edu,Scenarios,"A, C",Author ""Lifespan"" (2019)
+KEY RESEARCHERS,Aubrey de Grey,Researcher,Longevity escape velocity concept; SENS Research Foundation,https://www.sens.org,Scenarios,C,Controversial figure; mainstreamed radical longevity discourse
+KEY RESEARCHERS,Bryan Johnson,Practitioner,Blueprint — $2M/year longevity protocol; public biological age data,https://blueprint.bryanjohnson.com,Monitoring,A,Real-world elite longevity spending signal
+KEY RESEARCHERS,Shinya Yamanaka,Researcher,"Nobel Prize 2012 — cellular reprogramming; Yamanaka factors",,Scenarios,"A, C","CiRA (Center for iPS Cell Research), Kyoto"
+KEY RESEARCHERS,Morgan Levine,Researcher,Epigenetic clocks and biological age measurement,https://www.morganlevinescience.com,Monitoring,All,Yale; PhenoAge clock developer
+KEY RESEARCHERS,Andrew Steele,Researcher,Computational biologist; author ""Ageless: The New Science of Getting Older Without Getting Old"" (2020),,Scenarios,All,Science communication on longevity
+KEY RESEARCHERS,Nir Barzilai,Researcher,TAME trial PI; centenarian genetics,https://www.einstein.yu.edu,Critical Uncertainties,B,Einstein College of Medicine
+INSTITUTIONAL SOURCES,WHO Global Health Observatory,Database,"Healthy life expectancy, global mortality, disease burden data",https://www.who.int/data/gho,Monitoring,"B, C",Primary source for global healthspan metrics
+INSTITUTIONAL SOURCES,NIH National Institute on Aging,Institution,Primary US public funder of aging research,https://www.nia.nih.gov,Strategic Options,All,Budget and research direction signal
+INSTITUTIONAL SOURCES,ARPA-H,Institution,Advanced Research Projects Agency for Health — US,https://arpa-h.gov,Strategic Options,"B, C",Moonshot health research funding
+INSTITUTIONAL SOURCES,FDA (CDER),Regulator,US drug approval; aging-as-disease reclassification decisions,https://www.fda.gov,Critical Uncertainties,All,Regulatory paradigm shift signal
+INSTITUTIONAL SOURCES,EMA,Regulator,European Medicines Agency — aging trial endpoint policy,https://www.ema.europa.eu,Critical Uncertainties,All,European regulatory counterpart to FDA
+INSTITUTIONAL SOURCES,International Futures Forum,Think Tank,Three Horizons framework and practice,https://www.internationalfuturesforum.com,Methodology,All,Source of Three Horizons framework
+INSTITUTIONAL SOURCES,RAND Corporation,Think Tank,Original scenario planning (Herman Kahn),https://www.rand.org,Methodology,All,Foundation of modern foresight practice
+INSTITUTIONAL SOURCES,WHO Essential Medicines List,Database,Tracks medicines achieving universal essential status,https://www.who.int/groups/expert-committee-on-selection-and-use-of-essential-medicines,Monitoring,"B, C",AI diagnostics signal
+INSTITUTIONAL SOURCES,USPTO,Database,US patent filings — longevity IP concentration monitoring,https://patents.google.com,Monitoring,"A, D",Patent exclusivity signal
+DATA & MONITORING SOURCES,ClinicalTrials.gov,Database,FDA-mandated registry of all clinical trials,https://clinicaltrials.gov,Monitoring,All,Primary source for Phase 2/3 trial tracking
+DATA & MONITORING SOURCES,bioRxiv,Preprint Server,Biology preprints — early research signals,https://www.biorxiv.org,Monitoring,All,Leading indicator for research directions
+DATA & MONITORING SOURCES,Google Patents,Database,Patent filing search and analysis,https://patents.google.com,Monitoring,A,IP concentration monitoring
+DATA & MONITORING SOURCES,EPO Espacenet,Database,European patent database,https://worldwide.espacenet.com,Monitoring,A,EU patent filings
+DATA & MONITORING SOURCES,Bloomberg Health,Media/Data,Healthcare market data and analysis,https://www.bloomberg.com/health,Monitoring,A,Clinic pricing and market signals
+DATA & MONITORING SOURCES,STAT News,Media,Life sciences journalism,https://www.statnews.com,Monitoring,All,High-quality biotech/pharma reporting
+DATA & MONITORING SOURCES,Nature,Journal,Primary peer-reviewed science journal,https://www.nature.com,Monitoring,All,Benchmark for confirmed scientific findings
+DATA & MONITORING SOURCES,MIT Technology Review,Media,Technology and science analysis,https://www.technologyreview.com,Monitoring,All,Accessible science journalism
+DATA & MONITORING SOURCES,Science,Journal,Primary peer-reviewed science journal,https://www.science.org,Monitoring,All,Benchmark for confirmed scientific findings
+DATA & MONITORING SOURCES,Pew Research Center,Research,Public opinion and social trends surveys,https://www.pewresearch.org,Monitoring,D,Trust in science surveys
+DATA & MONITORING SOURCES,YouGov,Research,Public opinion polling,https://yougov.co.uk,Monitoring,D,Public trust tracking
+DATA & MONITORING SOURCES,PitchBook,Financial Data,Venture capital and biotech funding rounds,https://pitchbook.com,Monitoring,D,Capital allocation signal (R&D vs. products)
+INDUSTRY & MARKET,GLP-1 Drugs (Ozempic/Wegovy class),Drug Class,Semaglutide and successors — unexpected longevity effects beyond weight,https://www.novo-nordisk.com,Drivers,B,Key incremental intervention signal
+INDUSTRY & MARKET,iGEM Foundation,Community,International Genetically Engineered Machine — open-source biology,https://igem.org,Monitoring,C,Open-source biology democratization signal
+INDUSTRY & MARKET,OpenBiome,Organization,Open-source microbiome research,https://openbiome.org,Monitoring,C,Democratization of microbiome medicine
+INDUSTRY & MARKET,Cipla,Generic Pharma,India-based generic drug manufacturer,https://www.cipla.com,Monitoring,C,Pre-positioning for generic longevity drugs
+INDUSTRY & MARKET,Sun Pharma,Generic Pharma,India-based generic drug manufacturer,https://www.sunpharma.com,Monitoring,C,Generic manufacturing capacity signal
+INDUSTRY & MARKET,SENS Research Foundation,Research Foundation,Strategies for Engineered Negligible Senescence — fundamental aging repair,https://www.sens.org,Scenarios,C,Aubrey de Grey founded; non-profit longevity research
+INDUSTRY & MARKET,Buck Institute for Research on Aging,Research Institute,Dedicated aging research institute,https://www.buckinstitute.org,Scenarios,"B, C",Leading independent aging research center
+INDUSTRY & MARKET,Glenn Foundation for Medical Research,Funding,Primary private funder of aging biology research,https://glennfoundation.org,Strategic Options,"B, C",Key philanthropic funder signal
+INDUSTRY & MARKET,Longevity Dividend Initiative,Policy Initiative,Economic case for delaying aging — political advocacy,https://www.longevitydividend.org,Strategic Options,"B, C",Bridges science and policy
+INDUSTRY & MARKET,Metformin,Drug,First candidate for aging-as-disease clinical trial (TAME),https://clinicaltrials.gov,Critical Uncertainties,"B, C","Cheap, generic; regulatory precedent potential"
